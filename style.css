@@ -1,0 +1,84 @@
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: #0d8a9e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor{
+    display: grid;
+    gap: 20px;
+    width: 400px;
+    background: #e5f9f8;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f2b2d;
+}
+
+.numeros {
+    display: grid;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    font-size: 18px;
+    background: #0d8a9e;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.botones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    width: 130px;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: #0d8a9e;
+    color: #1f2b2d;
+    font-size: 20px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+button:hover {
+    background: #12b2c1;
+}
+
+.salida {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+    background: #e5f9f8;
+    color: #1f2b2d;
+    text-align: center;
+    padding: 0px 0;
+}
+
+@media (max-width:480px) {
+    .contenedor{
+        width: 95%;
+    }
+    .botones{
+        flex-direction: column;
+    }
+    button{
+        width: 100%;
+    }
+}
